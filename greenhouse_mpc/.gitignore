@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.venv
+venv/
+
+# Data (keep the CSV but ignore generated data)
+data/*.xlsx
+data/generated_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
